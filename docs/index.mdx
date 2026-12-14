@@ -1,0 +1,19 @@
+# aiml-calc
+
+Classic AI and machine-learning algorithms from Russell and Norvig's *Artificial Intelligence: A Modern Approach*, implemented in pure Python and worked step by step, with a web UI and an MCP server. Live at [aiml.dannypenrose.com](https://aiml.dannypenrose.com).
+
+## What's here
+
+- [Product overview](/aiml-calc/product-overview): what it does, how it works, the algorithms, the architecture and its limits.
+- [Changelog](/aiml-calc/changelog): documentation updates, newest first.
+
+## Quick start
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e ".[ui]"
+.venv/bin/aiml-calc-ui        # web UI on http://localhost:8501
+.venv/bin/aiml-calc           # MCP server (stdio)
+```
+
+Tests: `.venv/bin/pip install -e ".[dev]"`, then `.venv/bin/pytest`.
